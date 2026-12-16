@@ -4,9 +4,9 @@
 # ordered 
 # Duplicate 
 # contain different data type 
-print('-------- LIST -----------')
+# print('-------- LIST -----------')
 
-friends = ['one', 'two', 'three', 'four','five']
+# friends = ['one', 'two', 'three', 'four','five']
 
 # print('First index : ', friends[0], '\nLast index : '+friends[-1])
 # print(friends[1:3])
@@ -18,14 +18,14 @@ friends = ['one', 'two', 'three', 'four','five']
 # friends.extend(['six', 'seven'])
 # print("After Extend Operations: ", friends)
 
-operation ='append'
-print("Friends List: ", friends)
-if operation == "append":
-    friends.append(['six', 'seven']) # ['one', 'two', 'three', 'four', 'five', ['six', 'seven']]
-    print("After Append Operation: ",friends)
-else:
-    friends.extend(['six', 'seven'])
-    print("After Extend Operations: ", friends)
+# operation ='append'
+# print("Friends List: ", friends)
+# if operation == "append":
+#     friends.append(['six', 'seven']) # ['one', 'two', 'three', 'four', 'five', ['six', 'seven']]
+#     print("After Append Operation: ",friends)
+# else:
+#     friends.extend(['six', 'seven'])
+#     print("After Extend Operations: ", friends)
     
 
 
@@ -76,3 +76,76 @@ else:
 # print('lucky_numbers', lucky_numbers)
 
 
+# List Comprehension - Process records efficiently 
+
+#List Comprehension is a shorter and cleaner way to create a new list from an existing iterable (such as a list, range, or string).
+# Instead of writing multiple lines using a for loop, you can write everything in a single line.
+
+# 1. Traditional approach (using for loop), 
+# Suppose you want to create a list of numbers from 1 to 10.
+
+numbers = []
+
+for num in range(1, 11):
+    numbers.append(num)
+
+print(numbers)
+
+# 2. Using List Comprehension : The same code can be written in one line:
+
+
+numbers = [num for num in range(1, 11)]
+
+print(numbers)
+
+#Syntax:
+# new_list = [expression for item in iterable]
+
+# Understand each part:
+# Part	Meaning
+# expression	What you want to store
+# item	Variable representing each element
+# iterable	List, range, string, etc.
+
+# 3. List Comprehension with conditions (if)
+
+even_numbers = [num for num in range(1, 11) if num % 2 == 0]
+
+print(even_numbers)
+
+
+# 6. List Comprehension with if-else
+
+numbers = [1, 2, 3, 4, 5]
+
+result = ["Even" if num % 2 == 0 else "Odd" for num in numbers]
+
+print(result)
+
+# Notice the difference:
+# - if at the end filters elements.
+# - if-else before the for decides what value to store.
+
+# 4. List Comprehension with calculations
+
+squares = [num ** 2 for num in range(1, 6)]
+
+print(squares)
+
+# 5. List Comprehension with strings
+
+names = ["prakash", "sneha", "rahul"]
+
+uppercase_names = [name.upper() for name in names]
+
+print(uppercase_names)
+
+
+
+# 7. Practical Data Engineering example
+
+amounts = [1000, 2500, 500, 4000, 1500]
+
+high_value_transactions = [amount for amount in amounts if amount >= 2000]
+
+print(high_value_transactions)
