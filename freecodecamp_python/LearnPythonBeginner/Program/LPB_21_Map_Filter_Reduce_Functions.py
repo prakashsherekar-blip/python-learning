@@ -147,6 +147,8 @@ discounted_data = list(
     )
 print('Apply a 10% discount :', discounted_data)
 
+
+# Step 3: Calculate total discounted amount
 total_amount = reduce(
     lambda a, b: a + b["discounted_amount"],
     discounted_data,

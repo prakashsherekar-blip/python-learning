@@ -60,4 +60,14 @@ result = get_numbers()
 print(next(result))
 print(next(result))
 print(next(result))
-print(next(result))
+# print(next(result)) # A fourth next(result) raises StopIteration because the generator has finished.
+
+
+# 4. Difference between return and yield
+# Feature	return	yield
+# Purpose	Returns a result	Produces values one at a time
+# Execution	Terminates function	Pauses function
+# Output	Value	Generator object
+# Memory	May require storing a complete result	Can generate values on demand
+# Multiple values	Can return a list/tuple	Can yield values individually
+# Resume execution	No	Yes
